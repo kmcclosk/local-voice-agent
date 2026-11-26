@@ -1,0 +1,8 @@
+node_modules/
+.models/
+.logs/
+out/
+console-recordings/
+.env
+.env.local
+.DS_Store
